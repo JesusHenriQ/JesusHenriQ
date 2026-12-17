@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=gradient&color=0e7490,22d3ee,818cf8,a78bfa&height=180&section=header&text=Henrique%20Jesus&fontSize=42&fontColor=ffffff&animation=fadeInDown&fontAlignY=35&desc=Suporte%20de%20TI%20%7C%20Service%20Desk%20%7C%20Back%20Office%20%7C%20Automa%C3%A7%C3%A3o&descAlignY=60&descSize=16" alt="Banner futurista neon — Henrique Jesus" />
+![Banner neon](https://img.shields.io/badge/%E2%9A%A1%20HENRIQUE%20JESUS%20%E2%9A%A1-0e7490?style=for-the-badge&labelColor=164e63)
+
+![Suporte de TI](https://img.shields.io/badge/Suporte%20de%20TI-22d3ee?style=for-the-badge&logoColor=black)
+![Service Desk](https://img.shields.io/badge/Service%20Desk-818cf8?style=for-the-badge&logoColor=white)
+![Back Office](https://img.shields.io/badge/Back%20Office-a78bfa?style=for-the-badge&logoColor=white)
+![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-34d399?style=for-the-badge&logoColor=black)
 
 # ⚡ Olá, eu sou o Henrique Jesus ⚡
 
