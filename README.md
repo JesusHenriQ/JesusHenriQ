@@ -1,3 +1,35 @@
-[<span><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></span>
+# Olá, eu sou o Henrique Jesus
 
-<span>[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=JesusHenriQ&bg_color=403d3d&color=ffffff&line=deddda&point=e01b24&area=true&hide_border=true)
+Profissional de Suporte de TI, Service Desk e Back Office, com atendimento multicanal e criação de automações.
+
+## Sobre mim
+
+Atuo com suporte de TI, service desk e back office, prestando atendimento multicanal e criando automações para apoiar rotinas e processos de trabalho.
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas (ADS) — concluído
+- Gestão de TI — em andamento
+- Pós-graduação em Desenvolvimento Full Stack
+
+## Tech Point
+
+Automação e Software na Tech Point: https://subtle-dasik-f63062.netlify.app
+
+## Promo All Ofertas
+
+https://promo-all-ofertas.netlify.app
+
+## Tecnologias e ferramentas
+
+- HTML
+- CSS
+- JavaScript
+- Excel
+- Power BI
+- Hardware e software
+
+## Contato
+
+- E-mail: henrique.pfjm@gmail.com
+- LinkedIn: https://www.linkedin.com/in/henrique-jesuspf
