@@ -1,7 +1,6 @@
 <div align="center">
 
 ![Banner neon](https://img.shields.io/badge/%E2%9A%A1%20HENRIQUE%20JESUS%20%E2%9A%A1-0e7490?style=for-the-badge&labelColor=164e63)
-
 ![Suporte de TI](https://img.shields.io/badge/Suporte%20de%20TI-22d3ee?style=for-the-badge&logoColor=black)
 ![Service Desk](https://img.shields.io/badge/Service%20Desk-818cf8?style=for-the-badge&logoColor=white)
 ![Back Office](https://img.shields.io/badge/Back%20Office-a78bfa?style=for-the-badge&logoColor=white)
@@ -19,70 +18,75 @@
 
 ## 🚀 Sobre mim
 
-Profissional de Suporte de TI, Service Desk e Back Office, com atendimento multicanal e criação de automações para apoiar rotinas e processos de trabalho.
+Profissional de Suporte de TI, Service Desk e Back Office, com atendimento multicanal e criação de automações e sistemas web para empresas. Experiência com abertura, triagem e resolução de chamados, atendimento a usuários, rotinas administrativas e uso de tecnologia para organizar processos e reduzir trabalho manual.
 
-Atuo com suporte de TI, service desk e back office, prestando atendimento multicanal e criando automações para apoiar rotinas e processos de trabalho.
+Além do suporte, desenvolvo projetos web e automações com HTML, CSS e JavaScript, com foco em páginas claras, funcionais e bem apresentadas — do portfólio pessoal a sistemas internos e dashboards.
 
-Na Tech Point, trabalho com automação e software.
+---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ O que eu faço
 
-<div align="center">
+- 🎧 **Suporte de TI e Service Desk:** atendimento a usuários, abertura e acompanhamento de chamados, triagem e resolução de problemas.
+- 🗂️ **Back Office:** rotinas administrativas, organização de informações e apoio operacional.
+- 🤖 **Automação:** criação de fluxos e ferramentas para reduzir tarefas repetitivas.
+- 💻 **Desenvolvimento web:** sites, sistemas internos, dashboards e páginas de projeto com HTML, CSS e JavaScript.
+- 🎓 **Mentoria:** apoio a estudantes de tecnologia no início da jornada.
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Hardware](https://img.shields.io/badge/-Hardware-8B5CF6?style=for-the-badge&logo=hardware&logoColor=white)
-![Software](https://img.shields.io/badge/-Software-06B6D4?style=for-the-badge&logo=windows&logoColor=white)
+---
 
-</div>
+## ⭐ Projetos em destaque
 
-## 🌌 Projetos em destaque
+### 💼 Portfólio Pessoal
+Meu portfólio web com apresentação, trajetória, serviços e projetos.
+- 🔗 Site: https://portfolio-henrique-jesus.netlify.app/
 
-### 💼 Portfólio — Henrique Jesus
-
-Currículo e portfólio futurista de Henrique Jesus — suporte de TI, service desk, back office e automação.
-
-- 🔗 [Portfólio público](https://muse.ai/s/portfolio-henrique-jesus-xvb6xaxkxyr92w3/sZp_HPbIEya36td-MOAVqlfVU9LjleQdVCliqwcbb20)
-- 🗂️ [Repositório: portfolio-henrique-jesus](https://github.com/JesusHenriQ/portfolio-henrique-jesus)
-- 🌐 [GitHub Pages](https://jesushenriq.github.io/portfolio-henrique-jesus/)
-
-### ⚙️ Tech Point
-
-Automação e Software na Tech Point.
-
-- 🔗 [subtle-dasik-f63062.netlify.app](https://subtle-dasik-f63062.netlify.app)
+### ⚡ Tech Point — Automation & Software
+Automações, planilhas inteligentes, dashboards e sistemas para empresas; mentoria para estudantes de tecnologia.
+- 🔗 Site: https://subtle-dasik-f63062.netlify.app
+- 🗂️ Repositório: https://github.com/JesusHenriQ/tech-point
 
 ### 🛒 Promo All Ofertas
+Página de ofertas de tecnologia com seleção diária e links para as lojas.
+- 🔗 Site: https://promo-all-ofertas.netlify.app
+- 🗂️ Repositório: https://github.com/JesusHenriQ/promo-all-ofertas
 
-- 🔗 [promo-all-ofertas.netlify.app](https://promo-all-ofertas.netlify.app)
+### 🎧 Fecaf Music
+Página web do projeto Fecaf Music.
+- 🔗 Site: https://fecaf-music.netlify.app
 
-## 🎓 Formação
+### 🎓 Help Acadêmico
+Página web do projeto Help Acadêmico, com apoio a estudantes.
+- 🔗 Site: https://help-academico.netlify.app
 
-- 🎓 Análise e Desenvolvimento de Sistemas (ADS) — concluído
-- 🎓 Gestão de TI — em andamento
-- 🎓 Pós-graduação em Desenvolvimento Full Stack
+### 🥤 Página da Coca-Cola
+Recriação de página em estilo de landing page com HTML e CSS.
+- 🔗 Site: https://pagina-da-coca-cola.netlify.app
+
+---
+
+## 🧰 Tecnologias e ferramentas
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
 
 ## 📫 Contato
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/-Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=black)](mailto:henrique.pfjm@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrique-jesuspf)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JesusHenriQ)
-
-✉️ henrique.pfjm@gmail.com
-
-🔗 LinkedIn: [linkedin.com/in/henrique-jesuspf](https://www.linkedin.com/in/henrique-jesuspf)
-
-</div>
+- **E-mail:** henrique.pfjm@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/henrique-jesus-047b852b0
+- **GitHub:** [@JesusHenriQ](https://github.com/JesusHenriQ)
 
 ---
 
 <div align="center">
 
-⚡ Suporte de TI · Service Desk · Back Office · Automação ⚡
+⚡ **Henrique Jesus — Suporte de TI | Automação | Software** ⚡
+
+*Tecnologia, organização e atendimento com qualidade.*
 
 </div>
